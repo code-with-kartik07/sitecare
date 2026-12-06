@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35943498/README.md)
 # SiteCare
 
 A simple static website that provides a monthly website maintenance checklist.
